@@ -13,6 +13,20 @@
 - Observations
   - ZigZag Move
   - ...
+#### 1.1.1 Reinforcement Learning for Local Plan: Following CurvedLine
+[![alt text](https://img.youtube.com/vi/NpJTaJXHITU/0.jpg)](https://youtu.be/NpJTaJXHITU)
+- Constraints
+  - Just Test Previous Trained Model on 400x400 map. (Without Training on 400x400 map)
+  - SubGoal
+  - Num Exps: 20,000, Num Steps:40,000
+  - X/Y Move Only (No Rotation)
+  - Wall Inside
+  - No Moving Obstacle
+  - 4frame skip
+  - Use Last 4 frame
+- Observations
+  - ZigZag Move
+  - ...
 
 ### 2018-04-05 
 #### 1.0 Reinforcement Learning for Local Plan: BaseLine
