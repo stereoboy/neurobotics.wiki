@@ -13,7 +13,7 @@
   - ZigZag Move
   - ...
 
-### 2018-04-05
+### 2018-04-05 1.0 Reinforcement Learning for Local Plan: BaseLine
 [![alt text](https://img.youtube.com/vi/NCzZ8_jXDDc/0.jpg)](https://youtu.be/NCzZ8_jXDDc)
 - Constraints
   - SubGoal
