@@ -1,5 +1,5 @@
 ### 2018-04-10
-#### Reinforcement Learning for Local Plan: Following CurvedLine
+#### 1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/_qGvCMVrrfU/0.jpg)](https://youtu.be/_qGvCMVrrfU)
 - Constraints
   - SubGoal
