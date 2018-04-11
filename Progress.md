@@ -1,4 +1,5 @@
 ### 2018-04-10
+[![alt text](https://img.youtube.com/vi/_qGvCMVrrfU/0.jpg)](https://youtu.be/_qGvCMVrrfU)
 https://youtu.be/_qGvCMVrrfU
 - Constraints
   - SubGoal
@@ -14,7 +15,7 @@ https://youtu.be/_qGvCMVrrfU
   - ...
 
 ### 2018-04-05
-https://youtu.be/NCzZ8_jXDDc
+[![alt text](https://img.youtube.com/vi/NCzZ8_jXDDc/0.jpg)](https://youtu.be/NCzZ8_jXDDc)
 - Constraints
   - SubGoal
   - Num Exps: 20,000, Num Steps:2,900,000
