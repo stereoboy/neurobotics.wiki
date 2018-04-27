@@ -1,3 +1,18 @@
+### 2018-04-27
+#### 2.0 Reinforcement Learning for Local Plan: X/Yaw Control, not XY Control
+[![alt text](https://img.youtube.com/vi/UHDdOb66Hfk/0.jpg)](https://youtu.be/UHDdOb66Hfk)
+- Constraints
+  - SubGoal
+  - Num Exps: 20,000, Num Steps:1,670,000
+  - X/Yaw Move Rotation!!!!
+  - Wall Inside
+  - No Moving Obstacle
+  - 4frame skip
+  - Use Last 4 frame
+- Observations
+  - Vibration at curved paths
+  - ...
+
 ### 2018-04-10
 #### 1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/_qGvCMVrrfU/0.jpg)](https://youtu.be/_qGvCMVrrfU)
