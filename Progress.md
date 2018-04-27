@@ -1,6 +1,7 @@
 ### 2018-04-27
 #### 2.0 Reinforcement Learning for Local Plan: X/Yaw Control, not XY Control
 [![alt text](https://img.youtube.com/vi/UHDdOb66Hfk/0.jpg)](https://youtu.be/UHDdOb66Hfk)
+
 - Constraints
   - SubGoal
   - Num Exps: 20,000, Num Steps:1,670,000
@@ -16,6 +17,7 @@
 ### 2018-04-10
 #### 1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/_qGvCMVrrfU/0.jpg)](https://youtu.be/_qGvCMVrrfU)
+
 - Constraints
   - SubGoal
   - Num Exps: 20,000, Num Steps:40,000
@@ -30,6 +32,7 @@
   - ...
 #### 1.1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/NpJTaJXHITU/0.jpg)](https://youtu.be/NpJTaJXHITU)
+
 - Constraints
   - Just Test Previous Trained Model on 400x400 map. (Without Training on 400x400 map)
   - SubGoal
@@ -46,6 +49,7 @@
 ### 2018-04-05 
 #### 1.0 Reinforcement Learning for Local Plan: BaseLine
 [![alt text](https://img.youtube.com/vi/NCzZ8_jXDDc/0.jpg)](https://youtu.be/NCzZ8_jXDDc)
+
 - Constraints
   - SubGoal
   - Num Exps: 20,000, Num Steps:2,900,000
