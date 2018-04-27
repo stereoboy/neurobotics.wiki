@@ -1,4 +1,6 @@
 ### 2018-04-27
+
+### X/Yaw Control
 #### 2.0 Reinforcement Learning for Local Plan: X/Yaw Control, not XY Control
 [![alt text](https://img.youtube.com/vi/UHDdOb66Hfk/0.jpg)](https://youtu.be/UHDdOb66Hfk)
 
@@ -10,9 +12,16 @@
   - No Moving Obstacle
   - 4frame skip
   - Use Last 4 frame
+  - Use tanh as the final activation function
 - Observations
   - Vibration at curved paths
   - ...
+
+##### 2.0.1 Reinforcement Learning for Local Plan: X/Yaw Control, not XY Control
+[![alt text](https://img.youtube.com/vi/V-Gp1wJUVPk/0.jpg)](https://youtu.be/V-Gp1wJUVPk)
+
+- Constraints
+  - Test Only, Trained on 200x200 map, Tested on 400x400 map)
 
 ### 2018-04-10
 #### 1.1 Reinforcement Learning for Local Plan: Following CurvedLine
@@ -30,7 +39,7 @@
 - Observations
   - ZigZag Move
   - ...
-#### 1.1.1 Reinforcement Learning for Local Plan: Following CurvedLine
+##### 1.1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/NpJTaJXHITU/0.jpg)](https://youtu.be/NpJTaJXHITU)
 
 - Constraints
