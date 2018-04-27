@@ -1,6 +1,5 @@
+## 2. X/Yaw Control
 ### 2018-04-27
-
-### X/Yaw Control
 #### 2.0 Reinforcement Learning for Local Plan: X/Yaw Control, not XY Control
 [![alt text](https://img.youtube.com/vi/UHDdOb66Hfk/0.jpg)](https://youtu.be/UHDdOb66Hfk)
 
@@ -23,6 +22,7 @@
 - Constraints
   - Test Only, Trained on 200x200 map, Tested on 400x400 map)
 
+# 1. X/Y Control
 ### 2018-04-10
 #### 1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/_qGvCMVrrfU/0.jpg)](https://youtu.be/_qGvCMVrrfU)
