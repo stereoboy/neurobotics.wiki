@@ -1,3 +1,24 @@
+## 3. X/Yaw Control + Forward Only 
+### 2018-04-27
+#### 3.0 Reinforcement Learning for Local Plan: X/Yaw Control + Foward Only
+[![alt text](https://img.youtube.com/vi/RIHtXhtvT4U/0.jpg)](https://youtu.be/RIHtXhtvT4U)
+
+- Constraints
+  - SubGoal
+  - Num Exps: 20,000, Num Steps:1,140,000
+  - X/Yaw Move Rotation!!!!
+  - Get Reward from Forward Movement only (Check Pose Orientation and Path Orientation)
+  - Wall Inside
+  - No Moving Obstacle
+  - 4 frame skip
+  - Use Last 4 frame
+  - Use linear function as the final activation function
+    - Easy Convergence
+- Observations
+  - Vibration at curved paths
+  - Stupid Vibration Behavior when moving backward.
+  - ...
+
 ## 2. X/Yaw Control
 ### 2018-04-27
 #### 2.0 Reinforcement Learning for Local Plan: X/Yaw Control, not XY Control
@@ -22,7 +43,7 @@
 - Constraints
   - Test Only, Trained on 200x200 map, Tested on 400x400 map)
 
-# 1. X/Y Control
+## 1. X/Y Control
 ### 2018-04-10
 #### 1.1 Reinforcement Learning for Local Plan: Following CurvedLine
 [![alt text](https://img.youtube.com/vi/_qGvCMVrrfU/0.jpg)](https://youtu.be/_qGvCMVrrfU)
