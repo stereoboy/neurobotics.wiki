@@ -1,5 +1,5 @@
 ## 3. X/Yaw Control + Forward Only 
-### 2018-04-27
+### 2018-05-02
 #### 3.0 Reinforcement Learning for Local Plan: X/Yaw Control + Foward Only
 [![alt text](https://img.youtube.com/vi/RIHtXhtvT4U/0.jpg)](https://youtu.be/RIHtXhtvT4U)
 
@@ -90,5 +90,9 @@
   - ZigZag Move
   - ...
 
+
+## 0. BaseLine
+[![alt text](https://img.youtube.com/vi/v=_cYN1tBiABs/0.jpg)](https://youtu.be/v=_cYN1tBiABs)
+https://www.youtube.com/watch?v=_cYN1tBiABs
 
 
