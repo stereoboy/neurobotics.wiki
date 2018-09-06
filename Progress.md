@@ -4,7 +4,9 @@
 [![alt text](https://img.youtube.com/vi/YgSrzGdZy9I/0.jpg)](https://youtu.be/YgSrzGdZy9I)
 [![alt text](https://img.youtube.com/vi/jrv5ms8Q2m4/0.jpg)](https://youtu.be/jrv5ms8Q2m4)
 
-- commit 51429ea80e0746e0842f4c9fe6ecf4f57cb57884
+- Data
+  - commit id: commit 51429ea80e0746e0842f4c9fe6ecf4f57cb57884
+  - trained model: https://drive.google.com/file/d/1ycEO59gT9H5TJ16pZtGjBzY19XB13z66/view?usp=sharing
 - Constraints
   - SubGoal
   - Num Exps: 20,000, Num Steps:460,000
