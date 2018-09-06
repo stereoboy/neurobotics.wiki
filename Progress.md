@@ -1,8 +1,10 @@
 ## 4. X/Y Control
 ### 2018-09-06
-#### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving Obstacle X2
+#### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving ObstacleX2
 [![alt text](https://img.youtube.com/vi/YgSrzGdZy9I/0.jpg)](https://youtu.be/YgSrzGdZy9I)
+[![alt text](https://img.youtube.com/vi/jrv5ms8Q2m4/0.jpg)](https://youtu.be/jrv5ms8Q2m4)
 
+- commit 51429ea80e0746e0842f4c9fe6ecf4f57cb57884
 - Constraints
   - SubGoal
   - Num Exps: 20,000, Num Steps:460,000
