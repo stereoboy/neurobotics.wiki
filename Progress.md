@@ -17,7 +17,7 @@
   - Use Last 4 frame
   - 200x200
 - Observations
-  - Stop before Moving Obstacle X2
+  - Stop to avoid Moving Obstacle X2
   - ...
 
 ## 3. X/Yaw Control + Forward Only 
