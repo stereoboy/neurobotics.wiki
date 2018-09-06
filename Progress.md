@@ -1,3 +1,21 @@
+## 4. X/Y Control
+### 2018-09-06
+#### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving Obstacle X2
+[![alt text](https://img.youtube.com/vi/YgSrzGdZy9I/0.jpg)](https://youtu.be/YgSrzGdZy9I)
+
+- Constraints
+  - SubGoal
+  - Num Exps: 20,000, Num Steps:460,000
+  - X/Y Move Only (No Rotation)
+  - Wall Inside
+  - No Moving Obstacle
+  - 2.5 hz
+  - Use Last 4 frame
+  - 200x200
+- Observations
+  - Stop before Moving Obstacle X2
+  - ...
+
 ## 3. X/Yaw Control + Forward Only 
 ### 2018-05-02
 #### 3.0 Reinforcement Learning for Local Plan: X/Yaw Control + Foward Only
