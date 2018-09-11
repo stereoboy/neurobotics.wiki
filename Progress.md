@@ -3,6 +3,7 @@
 #### 4.1 Reinforcement Learning for Local Plan: Following CurvedLine + Moving ObstacleX4 + Expanding Blacks
 [![alt text](https://img.youtube.com/vi/hgfkHLIc9CU/0.jpg)](https://youtu.be/hgfkHLIc9CU)
 [![alt text](https://img.youtube.com/vi/Z0n4Zq9vv5U/0.jpg)](https://youtu.be/Z0n4Zq9vv5U)
+[![alt text](https://img.youtube.com/vi/Av78D9lKsYc/0.jpg)](https://youtu.be/Av78D9lKsYc)
 
 - Data
   - commit id: 
