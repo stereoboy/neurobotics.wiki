@@ -6,7 +6,7 @@
 [![alt text](https://img.youtube.com/vi/Av78D9lKsYc/0.jpg)](https://youtu.be/Av78D9lKsYc)
 
 - Data
-  - commit id: 
+  - commit id: [0be3042734f98e02839626d3c2763828ae0846d8](https://github.com/stereoboy/neurobotics/commit/036f6cdd7d257d2b02d1acf36deba795b18874bb)
   - trained model: 
 - Constraints
   - SubGoal = 0.8
