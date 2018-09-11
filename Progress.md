@@ -30,7 +30,7 @@
 [![alt text](https://img.youtube.com/vi/jrv5ms8Q2m4/0.jpg)](https://youtu.be/jrv5ms8Q2m4)
 
 - Data
-  - commit id: commit 51429ea80e0746e0842f4c9fe6ecf4f57cb57884
+  - commit id: commit [51429ea80e0746e0842f4c9fe6ecf4f57cb57884](https://github.com/stereoboy/neurobotics/commit/51429ea80e0746e0842f4c9fe6ecf4f57cb57884)
   - trained model: https://drive.google.com/file/d/1ycEO59gT9H5TJ16pZtGjBzY19XB13z66/view?usp=sharing
 - Constraints
   - SubGoal
