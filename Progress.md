@@ -1,4 +1,28 @@
 ## 4. X/Y Control
+### 2018-09-11
+#### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving ObstacleX4 + Expanding Blacks
+[![alt text](https://img.youtube.com/vi/YgSrzGdZy9I/0.jpg)](https://youtu.be/YgSrzGdZy9I)
+[![alt text](https://img.youtube.com/vi/jrv5ms8Q2m4/0.jpg)](https://youtu.be/jrv5ms8Q2m4)
+
+- Data
+  - commit id: 
+  - trained model: 
+- Constraints
+  - SubGoal = 0.8
+  - Num Exps: 20,000, Num Steps:1,040,000
+  - Increase Moving Obstacles
+  - Expanding Blacks on Costmaps
+  - X/Y Move Only (No Rotation)
+  - Wall Inside
+  - No Moving Obstacle
+  - 2.5 hz
+  - Use Last 4 frame
+  - 200x200
+- Observations
+  - Stop to avoid Moving Obstacle X2
+  - ...
+
+
 ### 2018-09-06
 #### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving ObstacleX2
 [![alt text](https://img.youtube.com/vi/YgSrzGdZy9I/0.jpg)](https://youtu.be/YgSrzGdZy9I)
