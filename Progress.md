@@ -7,7 +7,7 @@
 
 - Data
   - commit id: [0be3042734f98e02839626d3c2763828ae0846d8](https://github.com/stereoboy/neurobotics/commit/036f6cdd7d257d2b02d1acf36deba795b18874bb)
-  - trained model: 
+  - trained model: [20180911.tar.gz](https://drive.google.com/open?id=164kTeXvwDZPvjp4Ly-S78cYfRbj3qibe)
 - Constraints
   - SubGoal = 0.8
   - Num Exps: 20,000, Num Steps:1,040,000
