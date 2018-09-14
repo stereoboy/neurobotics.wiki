@@ -4,8 +4,8 @@
 [![alt text](https://img.youtube.com/vi/pQ9eIAotEkA/0.jpg)](https://youtu.be/pQ9eIAotEkA)
 
 - Data
-  - commit id: []()
-  - trained model: []()
+  - commit id: [a4d440288bad58d23f6626fc8097d55007223961](https://github.com/stereoboy/neurobotics/commit/a4d440288bad58d23f6626fc8097d55007223961)
+  - trained model: [20180914.tar.gz](https://drive.google.com/open?id=1ALE75i1LhKJA2whyDs5woTWosblUsKp7)
 - Constraints
   - SubGoal = 0.8
   - Replay Buffer: On-Memory, ,Max_Size: 1,000,000, Start_Size: 2,000
