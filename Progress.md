@@ -1,7 +1,7 @@
 ## 4. X/Y Control
 ### 2018-09-14
 #### 4.2 Reinforcement Learning for Local Plan: Following CurvedLine + Moving Obstacle(x4 + Random) + Expanding Blacks
-[![alt text](https://img.youtube.com/vi/hgfkHLIc9CU/0.jpg)](https://youtu.be/hgfkHLIc9CU)
+[![alt text](https://img.youtube.com/vi/pQ9eIAotEkA/0.jpg)](https://youtu.be/pQ9eIAotEkA)
 
 - Data
   - commit id: []()
