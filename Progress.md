@@ -1,6 +1,29 @@
 ## 4. X/Y Control
+### 2018-09-14
+#### 4.2 Reinforcement Learning for Local Plan: Following CurvedLine + Moving Obstacle(x4 + Random) + Expanding Blacks
+[![alt text](https://img.youtube.com/vi/hgfkHLIc9CU/0.jpg)](https://youtu.be/hgfkHLIc9CU)
+
+- Data
+  - commit id: []()
+  - trained model: []()
+- Constraints
+  - SubGoal = 0.8
+  - Replay Buffer: On-Memory, ,Max_Size: 1,000,000, Start_Size: 2,000
+  - Num Exps: 20,000, Num Steps:1,550,000
+  - 4 Moving Obstacles: Random Movement using OU Process (Not simple circular motion)
+  - Expanding Blacks on Costmaps
+  - X/Y Move Only (No Rotation)
+  - Wall Inside
+  - 2.5 hz
+  - Use Last 4 frame
+  - 200x200
+- Observations
+  - Stop to avoid Moving Obstacle X2
+  - ...
+
+
 ### 2018-09-11
-#### 4.1 Reinforcement Learning for Local Plan: Following CurvedLine + Moving ObstacleX4 + Expanding Blacks
+#### 4.1 Reinforcement Learning for Local Plan: Following CurvedLine + Moving Obstacle(x4) + Expanding Blacks
 [![alt text](https://img.youtube.com/vi/hgfkHLIc9CU/0.jpg)](https://youtu.be/hgfkHLIc9CU)
 [![alt text](https://img.youtube.com/vi/Z0n4Zq9vv5U/0.jpg)](https://youtu.be/Z0n4Zq9vv5U)
 [![alt text](https://img.youtube.com/vi/Av78D9lKsYc/0.jpg)](https://youtu.be/Av78D9lKsYc)
@@ -11,11 +34,10 @@
 - Constraints
   - SubGoal = 0.8
   - Num Exps: 20,000, Num Steps:1,040,000
-  - Increase Moving Obstacles
+  - Increase Moving Obstacles: 2 -> 4
   - Expanding Blacks on Costmaps
   - X/Y Move Only (No Rotation)
   - Wall Inside
-  - No Moving Obstacle
   - 2.5 hz
   - Use Last 4 frame
   - 200x200
@@ -25,7 +47,7 @@
 
 
 ### 2018-09-06
-#### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving ObstacleX2
+#### 4.0 Reinforcement Learning for Local Plan: Following CurvedLine + Moving Obstacle(x2)
 [![alt text](https://img.youtube.com/vi/YgSrzGdZy9I/0.jpg)](https://youtu.be/YgSrzGdZy9I)
 [![alt text](https://img.youtube.com/vi/jrv5ms8Q2m4/0.jpg)](https://youtu.be/jrv5ms8Q2m4)
 
@@ -37,7 +59,6 @@
   - Num Exps: 20,000, Num Steps:460,000
   - X/Y Move Only (No Rotation)
   - Wall Inside
-  - No Moving Obstacle
   - 2.5 hz
   - Use Last 4 frame
   - 200x200
