@@ -13,7 +13,12 @@ $ rosrun neuro_deep_planner neuro_deep_planner_node.py --mode=train --dir=<dir_n
 
 $ rosrun neuro_deep_planner neuro_deep_planner_node.py --mode=eval --dir=<dir_name>
 ```
-
+(Option) Run the 'New' Simulation for Training/Evaluation
+--------------
+```
+$ rosrun neuro_deep_planner neuro_costmap_planner_node.py --mode=train --dir=<dir_name>
+$ rosrun neuro_deep_planner neuro_costmap_planner_node.py --mode=eval --dir=<dir_name>
+```
 Tensorboard
 --------------
 ```
